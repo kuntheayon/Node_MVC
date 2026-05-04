@@ -1,0 +1,20 @@
+{
+  "name": "node_mvc",
+  "version": "1.0.0",
+  "description": "Node.js MVC product application using controller, model, router, and app.js.",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "keywords": ["node", "express", "mvc", "product"],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
