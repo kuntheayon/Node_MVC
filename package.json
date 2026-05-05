@@ -4,10 +4,15 @@
   "description": "Node.js MVC product application using controller, model, router, and app.js.",
   "main": "app.js",
   "scripts": {
-    "start": "node app.js",
-    "dev": "nodemon app.js"
+    "start": "node server.js",
+    "dev": "nodemon server.js"
   },
-  "keywords": ["node", "express", "mvc", "product"],
+  "keywords": [
+    "node",
+    "express",
+    "mvc",
+    "product"
+  ],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
